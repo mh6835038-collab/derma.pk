@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derma.pk - Premium Imported Skincare & Essential Medicines</title>
+    <meta name="description" content="Premium imported skincare and essential medicines with doctor prescribed dispensing service. Free delivery across Pakistan on orders Rs 5000+. Guaranteed 100% genuine pharma brands.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <!-- Top announcement bar -->
+        <div class="announcement-bar">
+            <div class="container">
+                <span class="announcement-text">🕗 Sale ends in <span id="countdown">01:17:00:06</span></span>
+                <button class="btn btn-outline-white btn-sm">Check it out</button>
+            </div>
+        </div>
+
+        <!-- Main header -->
+        <div class="header-main">
+            <div class="container">
+                <div class="header-content">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <h1>Derma.pk</h1>
+                    </div>
+
+                    <!-- Search bar - desktop -->
+                    <div class="search-container desktop-only">
+                        <div class="search-box">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" placeholder="Search products..." class="search-input">
+                        </div>
+                    </div>
+
+                    <!-- Right side buttons -->
+                    <div class="header-actions">
+                        <button class="btn btn-ghost btn-icon desktop-only">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <button class="btn btn-ghost btn-icon cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-badge">3</span>
+                        </button>
+                        <button class="btn btn-ghost btn-icon mobile-menu-btn mobile-only">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mobile search -->
+                <div class="mobile-search mobile-only">
+                    <div class="search-box">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" placeholder="Search products..." class="search-input">
+                    </div>
+                </div>
+
+                <!-- Navigation menu -->
+                <nav class="main-nav">
+                    <div class="nav-links">
+                        <a href="#whitening" class="nav-link featured">Whitening & Brightening</a>
+                        <a href="#serums" class="nav-link">Serums and Treatments</a>
+                        <a href="#acne" class="nav-link">Acne and Oil Control</a>
+                        <a href="#cosmetics" class="nav-link">Cosmetics</a>
+                        <a href="#hair-care" class="nav-link">Hair Care</a>
+                        <a href="#medicines" class="nav-link">Medicines</a>
+                        <a href="#sunblock" class="nav-link">SunBlock & SPF</a>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Contact info bar -->
+        <div class="contact-bar">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-features">
+                        <span>✓ Premium Imported Skincare & Essential Medicines</span>
+                        <span class="tablet-hidden">✓ Strictly Doctor Prescribed Dispensing Service</span>
+                        <span class="desktop-only">✓ Free Delivery Across Pakistan on Orders Rs 5000+</span>
+                    </div>
+                    <div class="contact-phone">
+                        <i class="fas fa-phone"></i>
+                        <span>0304-111-5000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-slider">
+                <!-- Sale countdown banner -->
+                <div class="sale-banner">
+                    <div class="sale-content">
+                        <i class="fas fa-clock"></i>
+                        <span>Sale ends in</span>
+                        <div class="countdown-display">
+                            <span class="countdown-digit" id="hours">01</span>
+                            <span>:</span>
+                            <span class="countdown-digit" id="minutes">17</span>
+                            <span>:</span>
+                            <span class="countdown-digit" id="seconds">30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide content -->
+                <div class="slider-container">
+                    <div class="slide active">
+                        <picture class="slide-background">
+                            <source media="(min-width: 768px)" 
+                                    srcset="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=500&fit=crop&crop=center&q=80 1200w,
+                                            https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1920&h=800&fit=crop&crop=center&q=80 1920w">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=768&h=400&fit=crop&crop=center&q=80" 
+                                 alt="Professional medical skincare products for whitening and brightening" class="slide-image">
+                            <div class="slide-overlay"></div>
+                        </picture>
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <h2 class="slide-title">Whitening & Brightening</h2>
+                                <h3 class="slide-subtitle">Reveal Your Natural Glow</h3>
+                                <p class="slide-description">Discover powerful whitening and brightening skincare solutions.</p>
+                                <button class="btn btn-primary btn-lg">Shop Brightening Products</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <picture class="slide-background">
+                            <source media="(min-width: 768px)" 
+                                    srcset="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=500&fit=crop&crop=center&q=80 1200w,
+                                            https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1920&h=800&fit=crop&crop=center&q=80 1920w">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=768&h=400&fit=crop&crop=center&q=80" 
+                                 alt="Medical grade anti-acne treatment products" class="slide-image">
+                            <div class="slide-overlay"></div>
+                        </picture>
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <h2 class="slide-title">Anti-Acne</h2>
+                                <h3 class="slide-subtitle">Say Goodbye to Acne</h3>
+                                <p class="slide-description">Target blemishes and prevent breakouts with our expert-approved acne care range.</p>
+                                <button class="btn btn-primary btn-lg">Clear Your Skin Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <picture class="slide-background">
+                            <source media="(min-width: 768px)" 
+                                    srcset="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=1200&h=500&fit=crop&crop=center&q=80 1200w,
+                                            https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=1920&h=800&fit=crop&crop=center&q=80 1920w">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=768&h=400&fit=crop&crop=center&q=80" 
+                                 alt="Professional vitamin C serums and treatment products" class="slide-image">
+                            <div class="slide-overlay"></div>
+                        </picture>
+                        <div class="slide-content">
+                            <div class="slide-text">
+                                <h2 class="slide-title">Serums</h2>
+                                <h3 class="slide-subtitle">Boost Your Skincare Routine</h3>
+                                <p class="slide-description">Concentrated serums packed with active ingredients for youthful and glowing skin.</p>
+                                <button class="btn btn-primary btn-lg">Explore Serums</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation arrows -->
+                <button class="slider-nav prev-btn" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-nav next-btn" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Slide indicators -->
+                <div class="slider-indicators">
+                    <button class="indicator active" onclick="goToSlide(0)"></button>
+                    <button class="indicator" onclick="goToSlide(1)"></button>
+                    <button class="indicator" onclick="goToSlide(2)"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            
+            <div class="categories-grid" id="categories-grid">
+                <!-- Categories will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Banners -->
+    <section class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-banner gradient-primary">
+                    <picture class="service-image">
+                        <source media="(min-width: 768px)" 
+                                srcset="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&h=400&fit=crop&crop=center&q=80 600w">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop&crop=center&q=80" 
+                             alt="Medical skincare discount products">
+                        <div class="service-overlay"></div>
+                    </picture>
+                    <div class="service-content">
+                        <p class="service-title">DISCOUNT BOX</p>
+                        <h3 class="service-subtitle">Flat 5% Off</h3>
+                        <p class="service-description">on Essential</p>
+                        <button class="btn btn-primary btn-lg">Shop Now</button>
+                    </div>
+                </div>
+                
+                <div class="service-banner gradient-green">
+                    <picture class="service-image">
+                        <source media="(min-width: 768px)" 
+                                srcset="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop&crop=center&q=80 600w">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop&crop=center&q=80" 
+                             alt="Professional dermatology clinic interior">
+                        <div class="service-overlay"></div>
+                    </picture>
+                    <div class="service-content">
+                        <p class="service-title">SKIN TREATMENTS</p>
+                        <h3 class="service-subtitle">Glow Like</h3>
+                        <p class="service-description">Never Before</p>
+                        <div class="service-phone">
+                            <i class="fas fa-phone"></i>
+                            <span>0304-111-5000</span>
+                        </div>
+                        <button class="btn btn-success btn-lg">
+                            <i class="fas fa-calendar"></i>
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="service-banner gradient-orange">
+                    <picture class="service-image">
+                        <source media="(min-width: 768px)" 
+                                srcset="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&h=400&fit=crop&crop=center&q=80 600w">
+                        <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&h=300&fit=crop&crop=center&q=80" 
+                             alt="Beauty essentials combo products">
+                        <div class="service-overlay"></div>
+                    </picture>
+                    <div class="service-content">
+                        <p class="service-title">DEAL BOX</p>
+                        <h3 class="service-subtitle">Beauty Essentials</h3>
+                        <p class="service-description">Combo Offer</p>
+                        <button class="btn btn-warning btn-lg">Shop Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Product deals of the day</h2>
+                <p class="section-subtitle">Discover amazing deals on premium skincare products</p>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Main footer content -->
+            <div class="footer-main">
+                <!-- Company info -->
+                <div class="footer-section">
+                    <h3 class="footer-logo">Derma.pk</h3>
+                    <p class="footer-description">
+                        Premium imported skincare and essential medicines with strictly doctor prescribed dispensing service across Pakistan.
+                    </p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>0304-111-5000</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@derma.pk</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Lahore, Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick links -->
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Upload Prescription</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="footer-section">
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Skincare</a></li>
+                        <li><a href="#">Hair Care</a></li>
+                        <li><a href="#">Medicines</a></li>
+                        <li><a href="#">Cosmetics</a></li>
+                        <li><a href="#">Supplements</a></li>
+                        <li><a href="#">Treatments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer-section">
+                    <h4 class="footer-title">Stay Updated</h4>
+                    <p class="newsletter-description">
+                        Subscribe to our newsletter for exclusive offers and skincare tips.
+                    </p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="newsletter-input">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                    
+                    <!-- Social media -->
+                    <div class="social-links">
+                        <button class="btn btn-outline btn-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </button>
+                        <button class="btn btn-outline btn-icon">
+                            <i class="fab fa-instagram"></i>
+                        </button>
+                        <button class="btn btn-outline btn-icon">
+                            <i class="fab fa-twitter"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust indicators -->
+            <div class="trust-section">
+                <div class="trust-grid">
+                    <div class="trust-item">
+                        <div class="trust-icon">✓</div>
+                        <h5 class="trust-title">100% Genuine Products</h5>
+                        <p class="trust-description">Guaranteed authentic pharma brands</p>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-icon">🚚</div>
+                        <h5 class="trust-title">Free Delivery</h5>
+                        <p class="trust-description">On orders Rs 5000+ across Pakistan</p>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-icon">👨‍⚕️</div>
+                        <h5 class="trust-title">Doctor Prescribed</h5>
+                        <p class="trust-description">Strictly doctor prescribed dispensing</p>
+                    </div>
+                </div>
+            </div>
+ 
+            <!-- Bottom footer -->
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 Derma.pk. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
